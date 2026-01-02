@@ -1,4 +1,7 @@
+import { useParams } from "react-router";
 
 export const CoinDetail = () => {
-    return <div>This is the coin page</div>;
+    const { id } = useParams; // read dynamic values from url
+    
+    return <div>This is the coin page: {id} </div>;
 };
