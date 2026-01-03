@@ -18,7 +18,7 @@ export const CryptoCard = ( {crypto} ) => {
                 <div className="crypto-price">
                     <p className="price">{formatPrice(crypto.current_price)}</p>
                     <p className={`change ${crypto.price_change_percentage_24h >= 0 ? "positive" : "negative"}`}> 
-                        {crypto.price_change_percentage_24h >= 0 ? "↑" : "↓"}
+                        {crypto.price_change_percentage_24h >= 0 ? "↑" : "↓"}{" "}
                         {Math.abs(crypto.price_change_percentage_24h).toFixed(2)}%
                     </p>
                 </div>

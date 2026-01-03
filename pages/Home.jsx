@@ -12,8 +12,13 @@ export const Home = () => {
     
     // allows init fetch
     useEffect(() => {
-        fetchCryptoData();
+        const interval = setInterval(() => {
+            fetchCryptoData();
+        }, 30000);
+    
+        return () => clearInterval(interval);
     }, []);
+    
     // allows run whenever sortBy / cryptoList states changes value (dependencies)
     useEffect(() => {
         filterAndSort();
@@ -110,6 +115,10 @@ export const Home = () => {
                     ))}
                 </div>
             )}
+
+            <footer className="footer">
+                <p>Data provided by CoinGecko API</p>
+            </footer>
         </div>
     );
 };
