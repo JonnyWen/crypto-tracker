@@ -1,16 +1,79 @@
-# React + Vite
+# 📈 Cryptocurrency Price Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive cryptocurrency dashboard built with React that displays real-time and historical market data using the CoinGecko API, with interactive charts for trend analysis.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- View real-time cryptocurrency prices, rankings, and market capitalization  
+- Search and sort across hundreds of cryptocurrencies  
+- Visualize **historical price trends** with interactive charts  
+- Toggle between grid and list views  
+- Automatic data refresh without page reloads  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 How It Works
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. The frontend fetches live and historical market data from the **CoinGecko REST API**
+2. React state drives sorting, filtering, and search behavior
+3. **Recharts** is used to visualize price history over selectable time ranges
+4. UI updates dynamically as new data is fetched
+
+---
+
+## 🏗️ Tech Stack
+
+- **React**
+- **JavaScript**
+- **CSS**
+- **CoinGecko REST API**
+- **Recharts**
+
+---
+
+## 📁 Project Structure
+crypto-tracker/
+├── src/
+│ ├── components/
+│ ├── pages/
+│ └── App.js
+├── public/
+└── package.json
+
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js
+- npm
+
+### Installation & Run
+
+git clone https://github.com/your-username/crypto-tracker.git
+cd crypto-tracker
+npm install
+npm start
+
+## 📊 Data Visualization
+
+- Interactive line charts for historical price data
+
+- Responsive charts that adapt to screen size
+
+- Smooth transitions and hover tooltips via Recharts
+
+##  📌 Future Improvements
+
+- Time-range selection (1D / 7D / 1M / 1Y)
+
+- Dark/light theme toggle
+
+- Favorite coins watchlist
+
+- Backend caching for reduced API calls
+
+- AI daily crypto market overview
