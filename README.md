@@ -30,19 +30,7 @@ A responsive cryptocurrency dashboard built with React that displays real-time a
 - **CSS**
 - **CoinGecko REST API**
 - **Recharts**
-
----
-
-## 📁 Project Structure
-crypto-tracker/
-├── src/
-│ ├── components/
-│ ├── pages/
-│ └── App.js
-├── public/
-└── package.json
-
-
+  
 ---
 
 ## 🚀 Getting Started
@@ -53,7 +41,7 @@ crypto-tracker/
 
 ### Installation & Run
 
-git clone https://github.com/your-username/crypto-tracker.git
+git clone https://github.com/JonnyWen/crypto-tracker.git
 cd crypto-tracker
 npm install
 npm start
